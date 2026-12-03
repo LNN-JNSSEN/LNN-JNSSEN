@@ -1,16 +1,17 @@
-## Hi there 👋
+<p align=center> ☆☆☆☆
 
-<!--
-**LNN-JNSSEN/LNN-JNSSEN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+<br/>
+  <br/>ㅤㅤㅤㅤ❛ ❛ '𝘤𝘢𝘶𝘴𝘦 𝘐 𝘸𝘢𝘯𝘯𝘢 𝘥𝘢𝘯𝘤𝘦 𝘸𝘪𝘵𝘩 𝘺𝘰𝘶,, <br/> ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝘢𝘭𝘭 𝘯𝘪𝘨𝘩𝘵.. ❜ ❜
+<br/>
+<br/>
+<br/>
+  <br/>
+  <br/> <img width="1280" height="434" alt="image" src="https://github.com/user-attachments/assets/eb7b8e53-ef15-4a1e-a3b9-d6947c5b63a4" />
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align=center>
+-♪ ♬ ,☆  <a href="https://toyhou.se/42699037.lynn-jenssen">TOYHOUSE</a> ,, <a href="https://lynnjenssen.carrd.co">CARRD</a> ,, <a href="https://open.spotify.com/playlist/58SfO8m14rzqlR5A0DNzUA?si=2e8787b30c9d4b58">SPOTIFY PLAYLIST</a> ♪, ☆
+  <br/>
+  <br/>
+  <br/>
